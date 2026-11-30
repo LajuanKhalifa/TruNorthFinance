@@ -1,0 +1,173 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #080d0b;
+  color: #f5f7f6;
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+.app {
+  max-width: 760px;
+  margin: auto;
+}
+
+header, .brand, .stats {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+header {
+  padding: 15px 0 25px;
+  flex-wrap: wrap;
+}
+
+.brand {
+  justify-content: flex-start;
+}
+
+.logo {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  border-radius: 13px;
+  background: #087a50;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 19px;
+  margin: 0;
+}
+
+header p, .welcome p, .balance p {
+  color: #9ba9a2;
+  font-size: 12px;
+}
+
+.status {
+  color: #36d69a;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.welcome, .balance, .stat, .panel {
+  background: #111b16;
+  border: 1px solid #26372d;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+.welcome h2 {
+  font-size: 25px;
+  margin: 10px 0;
+}
+
+.welcome span, .balance span {
+  color: #9ba9a2;
+  font-size: 13px;
+}
+
+.balance {
+  background: linear-gradient(135deg, #075b3d, #10291d);
+}
+
+.balance h2 {
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.stats {
+  align-items: stretch;
+}
+
+.stat {
+  flex: 1;
+}
+
+.stat p {
+  color: #9ba9a2;
+  margin-top: 0;
+}
+
+.stat h3 {
+  font-size: 21px;
+  margin-bottom: 0;
+}
+
+.panel h2 {
+  font-size: 18px;
+  margin-top: 0;
+}
+
+input, select {
+  width: 100%;
+  padding: 14px;
+  margin: 7px 0;
+  border-radius: 9px;
+  border: 1px solid #34483b;
+  background: #080d0b;
+  color: white;
+  font-size: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 9px;
+  background: #0b9b65;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.transaction {
+  display: flex;
+  justify-content: space-between;
+  padding: 13px 0;
+  border-bottom: 1px solid #26372d;
+}
+
+.income {
+  color: #36d69a;
+}
+
+.expense {
+  color: #ff8585;
+}
+
+.empty {
+  color: #9ba9a2;
+  font-size: 14px;
+}
+
+footer {
+  text-align: center;
+  color: #75847b;
+  font-size: 12px;
+  padding: 25px 0;
+}
+
+@media (max-width: 450px) {
+  body {
+    padding: 12px;
+  }
+
+  .stats {
+    gap: 8px;
+  }
+
+  .balance h2 {
+    font-size: 32px;
+  }
+}
